@@ -1,43 +1,26 @@
 # Kith Precision Services
 
-**Helping You Thrive in a World of Change.**
+**Open weights. Open source. Yours to keep.**
 
----
+We build toward super intelligence (SI), in the open. We post-train and custom-mix open models, and build the
+inference that serves them and the interfaces people reach them through. The models are out now, open weight. The code follows, open source.
 
-## Who We Are
+## What we make
 
-Kith Precision Services is an AI consulting firm built exclusively around Anthropic's Claude platform. We help companies on Claude Team and Enterprise plans deploy real workflows, train their teams, and get measurable outcomes — not slide decks.
+- **Models.** Post-trained and custom-mixed, sized to run on hardware you own. Newest:
+  [Inkling 2 Mini Lean](https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-GGUF), our fine-tune of Thinking Machines
+  Lab's Inkling 2 Mini: every expert kept, 3.3 bits per weight, one 24 GB GPU.
+- **Inference.** Annul, our inference engine, is being readied for open source. Our llama.cpp patch for zero-padded experts ships with the model it serves.
+- **Interfaces.** Vesica, where people work beside these models, is in the making, and will be open like the rest.
 
-Every engagement is senior-led. No handoffs to junior staff, no bait-and-switch. You get experienced engineers who know Claude deeply and ship working solutions.
+## Built for ownership, not dependency
 
-## What You'll Find Here
+No subscription. No license key. No kill switch. The weights, the code and the method are yours.
 
-This organization hosts the tools and resources we build in the course of our work:
+## Support the work
 
-- **Client tooling** — utilities and integrations developed during engagements
-- **Internal systems** — the infrastructure that powers how we deliver
-- **Open resources** — guides, templates, and reference implementations for teams working with Claude
+Monthly sponsors on GitHub keep models training and code shipping in the open.
 
-## Kith Library
+[Sponsor Kith Precision Services](https://github.com/sponsors/Kith-Precision-Services)
 
-Kith Library is our prompt and playbook library — a curated collection of production-tested prompts, workflows, and adoption playbooks built to accelerate Claude deployment for client teams. It's the foundation we bring into every engagement and continuously refine based on what we see working across organizations.
-
-## Engagement Options
-
-We offer fixed-fee Rapid Launch Pilots to get teams from evaluation to production quickly:
-
-- **Starter Pilot** — $15K | 3 weeks | 1 use case deployed end-to-end
-- **Advanced Pilot** — $38K | 4–6 weeks | 2–3 use cases with deeper integration
-
-No hourly billing, no scope creep. Clear deliverables, fixed timelines.
-
-## Work With Us
-
-If your team is on Claude and wants to move faster, we should talk.
-
-**Website:** [kithps.com](https://kithps.com)
-**Book a call:** [Schedule with our team](https://meetings-na2.hubspot.com/kps/engage)
-
----
-
-&copy; 2026 Kith Precision Services. All rights reserved.
+Find us: [Hugging Face](https://huggingface.co/nbKPS) · [OnPremModels](https://onpremmodels.com/u/nbkps) · Website: [kithps.com](https://kithps.com) · [info@kithps.com](mailto:info@kithps.com)
