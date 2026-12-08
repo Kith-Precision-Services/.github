@@ -2,8 +2,8 @@
 
 **Open weights. Open source. Yours to keep.**
 
-We build toward super intelligence (SI), in the open. We post-train and custom-mix open models, and build the
-inference that serves them and the interfaces people reach them through. The models are out now, open weight. The code follows, open source.
+We build toward intelligence that works beside people and lifts them, in the open. We post-train and custom-mix
+open models, and build the inference that serves them and the interfaces people reach them through. The models are out now, open weight. The code follows, open source.
 
 ## What we make
 
