@@ -7,9 +7,10 @@ open models, and build the inference that serves them and the interfaces people 
 
 ## What we make
 
-- **Models.** Post-trained and custom-mixed, sized to run on hardware you own. Newest:
+- **Models.** Trained and tuned by us, sized to run on hardware you own. Newest:
   [Inkling 2 Mini Lean](https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-GGUF), our fine-tune of Thinking Machines
-  Lab's Inkling 2 Mini: every expert kept, 3.3 bits per weight, one 24 GB GPU.
+  Lab's Inkling 2 Mini, every expert kept, on one 24 GB GPU, and
+  [for Apple Silicon](https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-MLX).
 - **Inference.** [Annul](https://github.com/Kith-Precision-Services/annul), the engine that runs our models on AMD and Apple
   machines, is open source. [Annul Cerebras](https://github.com/Kith-Precision-Services/annul-cerebras) brings it to
   Cerebras. Our llama.cpp patch ships with the model it serves.
