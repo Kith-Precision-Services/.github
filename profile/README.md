@@ -26,4 +26,4 @@ Monthly sponsors on GitHub keep models training and code shipping in the open.
 
 [Sponsor Kith Precision Services](https://github.com/sponsors/Kith-Precision-Services)
 
-Find us: [Hugging Face](https://huggingface.co/nbKPS) · [OnPremModels](https://onpremmodels.com/u/nbkps) · Website: [kithps.com](https://kithps.com) · [info@kithps.com](mailto:info@kithps.com)
+Find us: [Hugging Face](https://huggingface.co/nbKPS) · [OnPremModels](https://onpremmodels.com/u/nbkps) · [X](https://x.com/Neil_KPS) · Website: [kithps.com](https://kithps.com) · [info@kithps.com](mailto:info@kithps.com)
