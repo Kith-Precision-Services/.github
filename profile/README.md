@@ -19,7 +19,7 @@ run on the shipped weights in Annul; stock Gemma 4 E2B scored 56.44% on DecideBe
 runs on [Annul](https://github.com/Kith-Precision-Services/annul) in C++ and
 [Kith Incubator](https://github.com/Kith-Precision-Services/kith-incubator) in Rust.
 
-[Try her free on OnPremModels](https://onpremmodels.com/models/tetractys-nano)
+[Try her free on OnPremModels](https://onpremmodels.com/models/tetractys-nano) · [Weights on Hugging Face](https://huggingface.co/nbKPS/Tetractys-Nano)
 
 ## The models
 
@@ -34,8 +34,6 @@ We train and tune open models and build the engine that runs them.
 | [Vellum v3](https://huggingface.co/nbKPS/Vellum-v3-GGUF) | **898/904**, our internal suite | Inkling 2 Mini, post-trained in Kith Incubator. |
 | [Inkling-Small REAP192](https://huggingface.co/nbKPS/Inkling-Small-REAP192-Refit-BF16) · [OnPremModels](https://onpremmodels.com/models/inkling-small-reap192-refit-bf16) | **192** of 256 experts a layer | Cut with REAP and refit: weights to build from. |
 
-Each model's card carries its base, license, size and how it was measured.
-
 ## The engines beneath them
 
 Open source, like the weights.
@@ -43,9 +41,9 @@ Open source, like the weights.
 - **[Annul](https://github.com/Kith-Precision-Services/annul)**, our inference engine, in C++. Runs our models on AMD,
   NVIDIA and Apple machines, Tetractys Nano among them.
   [Annul Cerebras](https://github.com/Kith-Precision-Services/annul-cerebras) brings it to Cerebras, and our llama.cpp
-  patches ship with the models they serve.
+  patches ship with the models they serve. Apache-2.0.
 - **[Kith Incubator](https://github.com/Kith-Precision-Services/kith-incubator)**, our trainer, in Rust. Fine-tunes and
-  post-trains on Metal, Vulkan or CPU. Vellum v3 was made in it, and it serves Tetractys Nano too.
+  post-trains on Metal, Vulkan or CPU. Vellum v3 was made in it, and it serves Tetractys Nano too. Apache-2.0.
 - **Vesica**, where people will work beside these models. In the making, and open like the rest when it lands.
 
 ## Built for ownership, not dependency
