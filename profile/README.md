@@ -27,7 +27,7 @@ We train and tune open models and build the engine that runs them.
 
 | Model | Measured | What it is |
 |---|---|---|
-| [gpt-oss-120b Loomed](https://huggingface.co/nbKPS/gpt-oss-120b-Loomed-GGUF) · [OnPremModels](https://onpremmodels.com/models/gpt-oss-120b-loomed-gguf) | **896/904**, our internal suite, before the last merge | OpenAI's gpt-oss-120b with a gated loop that thinks a little longer. |
+| [gpt-oss-120b Loomed](https://huggingface.co/nbKPS/gpt-oss-120b-Loomed-GGUF) · [OnPremModels](https://onpremmodels.com/models/gpt-oss-120b-loomed-gguf) | **897/904**, our internal suite, before the last merge | OpenAI's gpt-oss-120b with a gated loop that thinks a little longer. |
 | [gpt-oss-20b Loomed](https://huggingface.co/nbKPS/gpt-oss-20b-Loomed-GGUF) · [OnPremModels](https://onpremmodels.com/models/gpt-oss-20b-loomed-gguf) | **85.4%** IFEval prompt-strict, capped; stock 76.0% | The same loop at small size; on IFEval, about half of stock's output tokens. |
 | [Inkling 2 Small Lean](https://huggingface.co/nbKPS/Inkling-2-Small-Lean-GGUF) · [OnPremModels](https://onpremmodels.com/models/inkling-2-small-inkwell) | **902/904**, our internal suite | Inkwell: 594B trimmed to 326.8B, for 128 GB machines. |
 | Inkling 2 Mini Lean ([GGUF](https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-GGUF), [MLX](https://huggingface.co/nbKPS/Inkling-2-Mini-Lean-MLX)) · [OnPremModels](https://onpremmodels.com/models/inkling-2-mini-lean-gguf) | **24 GB**: one GPU or Mac runs her whole | Every expert kept, small enough for one card. |
